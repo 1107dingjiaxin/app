@@ -1,0 +1,43 @@
+.uploader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.uploader__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: #2563eb;
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.uploader__button:active {
+  transform: translateY(1px);
+}
+
+.uploader__error {
+  color: #b91c1c;
+  background: #fee2e2;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.85rem;
+}
+
+.uploader__progress {
+  width: 100%;
+}
+
+.uploader__progress progress {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+}
+

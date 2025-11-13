@@ -1,0 +1,107 @@
+.image-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.image-list__item {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  position: relative;
+}
+
+.image-list__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.image-list__item:hover {
+  background: #f3f4f6;
+}
+
+.image-list__item--active {
+  background: #e0f2fe;
+}
+
+.image-list__filename {
+  font-weight: 600;
+  color: #111827;
+  word-break: break-all;
+}
+
+.image-list__meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.image-list__status {
+  padding: 0.2rem 0.5rem;
+  border-radius: 0.5rem;
+  color: #1f2937;
+  background: #e5e7eb;
+}
+
+.image-list__status--manual {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.image-list__status--auto {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.image-list__status--reviewed {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.image-list__confidence {
+  color: #4b5563;
+}
+
+.image-list__empty {
+  padding: 1.5rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+.image-list__delete {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: none;
+  background: transparent;
+  color: #ef4444;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  padding: 0;
+}
+
+.image-list__delete:hover:not(:disabled) {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.image-list__delete:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+

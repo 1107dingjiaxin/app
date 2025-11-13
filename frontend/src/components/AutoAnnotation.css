@@ -1,0 +1,72 @@
+.auto-annotation {
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.auto-annotation h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+  color: #333;
+}
+
+.auto-annotation__actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.auto-annotation__button {
+  padding: 0.625rem 1.25rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.auto-annotation__button:hover:not(:disabled) {
+  background: #f5f5f5;
+  border-color: #bbb;
+}
+
+.auto-annotation__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.auto-annotation__button--primary {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.auto-annotation__button--primary:hover:not(:disabled) {
+  background: #0056b3;
+  border-color: #0056b3;
+}
+
+.auto-annotation__error {
+  padding: 0.75rem;
+  background: #fee;
+  color: #c33;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  font-size: 0.875rem;
+}
+
+.auto-annotation__result {
+  padding: 0.75rem;
+  background: #e8f5e9;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #2e7d32;
+}
+
+.auto-annotation__result p {
+  margin: 0.25rem 0;
+}
+
